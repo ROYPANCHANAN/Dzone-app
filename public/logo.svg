@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 80" fill="none">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D4AF75"/>
+      <stop offset="0.5" stop-color="#F5C6D8"/>
+      <stop offset="1" stop-color="#D4AF75"/>
+    </linearGradient>
+    <linearGradient id="rose" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E98BA9"/>
+      <stop offset="0.5" stop-color="#F5C6D8"/>
+      <stop offset="1" stop-color="#E98BA9"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <circle cx="40" cy="40" r="32" stroke="url(#rose)" stroke-width="3"/>
+    <path d="M40 14c-3 7.5-4.8 11.5-4.8 18a4.8 4.8 0 0 0 9.6 0c0-6.5-1.8-10.5-4.8-18z" fill="url(#rose)"/>
+    <path d="M40 20c2.1 5.2 3.6 8.8 3.6 12a3.6 3.6 0 0 1-7.2 0c0-3.2 1.5-6.8 3.6-12z" fill="#0D0B10"/>
+    <path d="M24 30c4.6 2.4 8.6 3.6 12 3.6s7.4-1.2 12-3.6" stroke="url(#rose)" stroke-width="3" stroke-linecap="round"/>
+    <path d="M26 45c4.2 1.9 8.4 3 14.4 3s10.2-1.1 14.4-3" stroke="url(#rose)" stroke-width="3" stroke-linecap="round"/>
+    <path d="M31 59c3 1.4 6 2.2 9.6 2.2s6.6-.8 9.6-2.2" stroke="url(#rose)" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="56" cy="22" r="4" fill="#D4AF75"/>
+  </g>
+  <text x="84" y="42" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="700" fill="url(#gold)">Glamour World</text>
+  <text x="84" y="62" font-family="Verdana, Arial, sans-serif" font-size="11" letter-spacing="3" fill="#B9AFBA">UNISEX SALON &amp; BEAUTY SPA</text>
+</svg>
